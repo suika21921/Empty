@@ -1,0 +1,5 @@
+{
+  "name": "BobaOrder - 訂飲料系統",
+  "description": "A modern drink ordering system connecting to Google Sheets and Gmail.",
+  "requestFramePermissions": []
+}
